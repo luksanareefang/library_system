@@ -1,16 +1,58 @@
-<<!DOCTYPE html>
-<html lang="th">
+<!DOCTYPE html>
+<html>
 <head>
     <meta charset="UTF-8">
     <title>ระบบยืมคืนหนังสือ</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #4e73df, #1cc88a);
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        .container {
+            background: white;
+            width: 400px;
+            margin: 100px auto;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            margin-bottom: 30px;
+            color: #333;
+        }
+
+        a {
+            display: block;
+            text-decoration: none;
+            background: #4e73df;
+            color: white;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        a:hover {
+            background: #2e59d9;
+        }
+    </style>
 </head>
+
 <body>
 
-<h2>ระบบยืมคืนหนังสือ</h2>
+<div class="container">
+    <h1>📚 ระบบยืมคืนหนังสือ</h1>
 
-<a href="register.html">สมัครสมาชิก</a><br><br>
-<a href="login.html">เข้าสู่ระบบ</a><br><br>
-<a href="book_list.php">ดูรายการหนังสือ</a>
+    <a href="register.php">สมัครสมาชิก</a>
+    <a href="login.php">เข้าสู่ระบบ</a>
+    <a href="show_books.php">ดูรายการหนังสือ</a>
+</div>
 
 </body>
 </html>
